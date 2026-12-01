@@ -43,5 +43,5 @@ jobs:
 
       - name: Wake up Streamlit App
         env:
-          STREAMLIT_APP_URL: ${{ secrets.STREAMLIT_APP_URL }}
+          STREAMLIT_APP_URL: ${{ vars.STREAMLIT_APP_URL }}
         run: python scripts/wake_streamlit.py
